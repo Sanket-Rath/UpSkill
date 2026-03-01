@@ -1,22 +1,34 @@
-# Welcome to your Lovable project
+🚀 UpSkill – Hackathon Management Platform
 
-## Project info
+UpSkill is a full-stack hackathon management platform designed to streamline event organization, team formation, participant registration, and overall hackathon coordination. It provides a structured and scalable system for both organizers and participants to manage hackathon workflows efficiently.
 
-**URL**: https://lovable.dev/projects/6afed160-9fa6-42b8-aa5e-9612b100f899
+🛠 Tech Stack
 
-## How can I edit this code?
+- Vite – Fast development build tool
+- TypeScript – Type-safe JavaScript development
+- React – Component-based frontend framework
+- shadcn-ui – Modern, reusable UI components
+- Tailwind CSS – Utility-first CSS framework for responsive design
 
-There are several ways of editing your application.
+✨ Key Features
 
-**Use Lovable**
+- Event creation and management
+- Participant registration system
+- Team formation and tracking
+- Role-based interface (Organizer / Participant)
+- Responsive and clean UI
+- Scalable and modular frontend architecture
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/6afed160-9fa6-42b8-aa5e-9612b100f899) and start prompting.
+🧠 Skills Gained
 
-Changes made via Lovable will be committed automatically to this repo.
+- Full-Stack Product Thinking
+- Component-Based Architecture Design
+- Type-Safe Application Development
+- UI/UX System Design with Modern Frameworks
 
 **Use your preferred IDE**
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+If you want to work locally using your own IDE, you can clone this repo and push changes.
 
 The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
@@ -60,14 +72,3 @@ This project is built with:
 - shadcn-ui
 - Tailwind CSS
 
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/6afed160-9fa6-42b8-aa5e-9612b100f899) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
