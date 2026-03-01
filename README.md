@@ -1,4 +1,4 @@
-🚀 UpSkill – Hackathon Management Platform
+# 🚀 UpSkill – Hackathon Management Platform
 
 UpSkill is a full-stack hackathon management platform designed to streamline event organization, team formation, participant registration, and overall hackathon coordination. It provides a structured and scalable system for both organizers and participants to manage hackathon workflows efficiently.
 
